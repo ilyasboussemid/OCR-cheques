@@ -1,0 +1,14 @@
+aws_region               = "eu-west-3"
+environment              = "dev"
+s3_bucket_name           = "cheques-images-s3storage"
+dynamodb_table_name      = "cheques-transactions"
+ecr_repository_name      = "check-ocr-tesseract"
+ocr_image_tag            = "latest"
+step_function_name       = "OCR-stepfunctions"
+log_retention_days       = 7
+api_throttle_rate_limit  = 5
+api_throttle_burst_limit = 5
+
+# Decommenter pour activer une alerte email des 0.01 USD
+# enable_zero_spend_budget = true
+# budget_alert_email       = "ton.email@example.com"
